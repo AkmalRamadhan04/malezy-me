@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Akmal Ramadhan — Urban Economics, Geospatial AI &amp; Applied Systems</title>
+    <meta
+      name="description"
+      content="Personal portfolio and research hub of Akmal Ramadhan — Urban Economics, Geospatial AI (MGWR, GeoShapley, XGBoost), reproducible open-source research tooling, and applied web systems."
+    />
+    <meta name="author" content="Akmal Ramadhan" />
+    <meta name="theme-color" content="#090d11" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#f8f7f4" media="(prefers-color-scheme: light)" />
+
+    <link rel="canonical" href="https://malezy.me/" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://malezy.me/" />
+    <meta property="og:site_name" content="malezy.me" />
+    <meta property="og:title" content="Akmal Ramadhan — Urban Economics, Geospatial AI &amp; Applied Systems" />
+    <meta
+      property="og:description"
+      content="Research hub and applied web products bridging spatial econometrics (MGWR, GeoShapley, XGBoost), reproducible systematic literature reviews (ScholarFlow MCP), and edge-native web apps."
+    />
+
+    <!-- Twitter / X -->
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Akmal Ramadhan — Urban Economics, Geospatial AI &amp; Applied Systems" />
+    <meta
+      name="twitter:description"
+      content="Urban Economics, Geospatial AI &amp; Applied Systems Researcher. Home of TOEFL-Mal, ScholarFlow MCP, and Indonesian urban land valuation research."
+    />
+
+    <!-- Prevent dark/light theme flash before first paint (defaults to crisp dark) -->
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('malezy-theme');
+          var theme = saved === 'light' || saved === 'dark' ? saved : 'dark';
+          var root = document.documentElement;
+          root.classList.toggle('dark', theme === 'dark');
+          root.dataset.theme = theme;
+        } catch (e) {
+          document.documentElement.classList.add('dark');
+          document.documentElement.dataset.theme = 'dark';
+        }
+      })();
+    </script>
+
+    <!-- Structured Data (JSON-LD) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Akmal Ramadhan",
+        "url": "https://malezy.me",
+        "jobTitle": "Urban Economics, Geospatial AI & Applied Systems Researcher",
+        "sameAs": ["https://github.com/AkmalRamadhan04"],
+        "knowsAbout": [
+          "Urban Economics",
+          "Spatial Econometrics",
+          "Multiscale Geographically Weighted Regression (MGWR)",
+          "GeoShapley",
+          "Geospatial AI",
+          "Automated Valuation Models",
+          "Reproducible Systematic Literature Reviews"
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+    <!-- Cookieless, privacy-first analytics (no tracking cookies; safely degrades offline) -->
+    <script async src="https://scripts.simpleanalyticscdn.com/latest.js"></script>
+  </body>
+</html>
