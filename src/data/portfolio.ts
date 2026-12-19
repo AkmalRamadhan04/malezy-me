@@ -349,6 +349,31 @@ export const portfolio: PortfolioData = {
       },
     },
     {
+      id: 'loker-batam',
+      name: 'Loker Batam',
+      url: 'https://loker.malezy.me',
+      displayUrl: 'loker.malezy.me',
+      status: 'live',
+      statusLabel: {
+        en: 'Live · Edge + GIS',
+        id: 'Live · Edge + GIS',
+      },
+      category: {
+        en: 'Batam Career & Job Intelligence',
+        id: 'Intelijen Karier & Loker Batam',
+      },
+      summary: {
+        en: 'Verified Batam career intelligence platform combining 116 official ATS/portal openings, an interactive Leaflet GIS industrial zone map (Batamindo, Panbil, Nongsa, Nagoya), UMK 2027 comparator (Rp 5.82M), AK-1 wizard, anti-scam defense, and strict 2-Zone ZDR AI CV matching bridged with TOEFL-Mal.',
+        id: 'Platform intelijen karier & loker Batam terverifikasi berisi 116 lowongan ATS/portal resmi, peta GIS interaktif kawasan industri (Batamindo, Panbil, Nongsa, Nagoya), kalkulator UMK 2027 (Rp 5,82 jt), wizard AK-1, anti-scam, dan AI CV matcher ZDR 2-Zona terhubung dengan TOEFL-Mal.',
+      },
+      highlights: ['116 Verified Jobs', 'Batam Industrial GIS', 'UMK 2027 · 2-Zone ZDR AI'],
+      stack: ['Cloudflare Pages & D1', 'Leaflet GIS', 'Workers AI ZDR', 'PropData Pipeline'],
+      ctaLabel: {
+        en: 'Open Loker Batam',
+        id: 'Buka Loker Batam',
+      },
+    },
+    {
       id: 'scholarflow-mcp',
       name: 'ScholarFlow MCP',
       url: 'https://github.com/AkmalRamadhan04/scholarflow-mcp',
