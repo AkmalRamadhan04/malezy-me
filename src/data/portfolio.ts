@@ -240,10 +240,10 @@ export const portfolio: PortfolioData = {
         },
       },
       {
-        value: '1,390',
+        value: '1,465+',
         label: {
-          en: '100% Deep TOEFL Explanations',
-          id: '100% Pembahasan Soal TOEFL',
+          en: 'Curated TOEFL & C1 Forensics',
+          id: 'Pembahasan TOEFL & Forensik C1',
         },
       },
     ],
@@ -330,18 +330,18 @@ export const portfolio: PortfolioData = {
       displayUrl: 'toefl.malezy.me',
       status: 'live',
       statusLabel: {
-        en: 'Live · v1.5 Voice Lab',
-        id: 'Live · v1.5 Voice Lab',
+        en: 'Live · v1.5.3 Voice + C1 Lab',
+        id: 'Live · v1.5.3 Voice + C1 Lab',
       },
       category: {
         en: 'Applied EdTech & Voice Lab',
         id: 'Platform EdTech & Voice Lab',
       },
       summary: {
-        en: 'Interactive TOEFL ITP and speaking preparation platform featuring 100% coverage of 1,390 deep distractor-trap explanations, a 3,330+ edge-cached audio studio, a 4D Speaking & MNC Interview Voice Lab with permanent C1 studio audio, and 20 multi-speaker dialogues.',
-        id: 'Platform persiapan TOEFL ITP dan speaking interaktif dengan cakupan 100% (1.390 pembahasan jebakan pengecoh), studio audio 3.330+, Speaking & MNC Interview Voice Lab ber-rubrik 4D dengan audio studio C1 permanen, serta 20 dialog multi-pembicara.',
+        en: 'Interactive TOEFL ITP and speaking preparation platform featuring 100% coverage of 1,390 deep distractor-trap explanations, a 50-item Academic Reading & Written Expression mastery pack, 25 C1 academic collocation & L1-transfer drills, a 3,330+ edge-cached audio studio, and a 4D Speaking & MNC Interview Voice Lab with 20 multi-speaker dialogues.',
+        id: 'Platform persiapan TOEFL ITP dan speaking interaktif dengan cakupan 100% (1.390 pembahasan pengecoh), 50 soal penguasaan Academic Reading & Written Expression, 25 drill kolokasi C1 & jebakan L1 Indonesia, studio audio 3.330+, serta 4D Speaking & MNC Interview Voice Lab dengan 20 dialog studio.',
       },
-      highlights: ['1,390 Deep Explanations (100%)', '4D Voice Lab + 20 Dialogs', '3,330+ Edge Audio'],
+      highlights: ['1,465+ Curated Items & Drills', '4D Voice Lab + 20 Dialogs', '3,330+ Edge Audio'],
       stack: ['Cloudflare Pages & D1', 'Gradium Full-Duplex TTS', 'Edge-Cached S3 Audio', 'Privacy-First'],
       ctaLabel: {
         en: 'Launch TOEFL-Mal',
@@ -355,18 +355,18 @@ export const portfolio: PortfolioData = {
       displayUrl: 'loker.malezy.me',
       status: 'live',
       statusLabel: {
-        en: 'Live · v1.2 Edge + GIS',
-        id: 'Live · v1.2 Edge + GIS',
+        en: 'Live · v1.2.1 Edge + GIS',
+        id: 'Live · v1.2.1 Edge + GIS',
       },
       category: {
         en: 'Batam Career & Job Intelligence',
         id: 'Intelijen Karier & Loker Batam',
       },
       summary: {
-        en: 'Verified Batam career intelligence platform combining 116 AI-enriched official ATS/portal openings, an interactive Leaflet GIS industrial zone map (Batamindo, Panbil, Nongsa, Nagoya), an R01–R10 deterministic anti-scam forensic engine, a bilingual UMK 2027 (Rp 5.82M) salary negotiation matrix, and strict 2-Zone ZDR AI CV matching.',
-        id: 'Platform intelijen karier & loker Batam terverifikasi berisi 116 lowongan ATS/portal resmi ter-enrich AI, peta GIS interaktif kawasan industri (Batamindo, Panbil, Nongsa, Nagoya), mesin forensik anti-scam 10 aturan (R01–R10), matriks negosiasi gaji bilingual UMK 2027 (Rp 5,82 jt), dan AI CV matcher ZDR 2-Zona.',
+        en: 'Verified Batam career intelligence platform combining 116 AI-enriched official ATS/portal openings, an interactive Leaflet GIS industrial zone map, a 5-zone MNC Industrial Playbook & 15 bilingual technical interview Q&As, an R01–R10 deterministic anti-scam forensic engine, a UMK 2027 (Rp 5.82M) salary negotiation matrix, and strict 2-Zone ZDR AI CV matching.',
+        id: 'Platform intelijen karier & loker Batam terverifikasi berisi 116 lowongan ATS/portal resmi ter-enrich AI, peta GIS interaktif kawasan industri, Playbook 5 Kawasan Industri MNC & 15 simulasi interview teknis bilingual, mesin forensik anti-scam 10 aturan (R01–R10), matriks negosiasi gaji UMK 2027 (Rp 5,82 jt), dan AI CV matcher ZDR 2-Zona.',
       },
-      highlights: ['116 AI-Enriched Jobs', 'R01–R10 Anti-Scam Engine', 'UMK 2027 Negotiation Matrix'],
+      highlights: ['116 AI-Enriched Jobs', '5-Zone Industrial Playbook', 'R01–R10 Anti-Scam & UMK 2027'],
       stack: ['Cloudflare Pages & D1', 'Leaflet GIS', 'Workers AI ZDR', 'Forensic Rule Engine'],
       ctaLabel: {
         en: 'Open Loker Batam',
@@ -380,19 +380,19 @@ export const portfolio: PortfolioData = {
       displayUrl: 'github.com/AkmalRamadhan04/scholarflow-mcp',
       status: 'open-source',
       statusLabel: {
-        en: 'Open Source · MCP',
-        id: 'Open Source · MCP',
+        en: 'Open Source · v0.2.1 MCP',
+        id: 'Open Source · v0.2.1 MCP',
       },
       category: {
         en: 'Reproducible Research Tooling',
         id: 'Perkakas Riset Reprodusibel',
       },
       summary: {
-        en: 'Open-source Model Context Protocol server engineered for deterministic SPAR-4-SLR and PRISMA 2020 systematic literature reviews, blinded co-coding audits, and manuscript integrity checks.',
-        id: 'Server Model Context Protocol open-source untuk tinjauan literatur sistematis SPAR-4-SLR & PRISMA 2020 yang deterministik, audit co-coding tersamar, dan verifikasi integritas manuskrip.',
+        en: 'Open-source Model Context Protocol server + Agent Skill bundle with 16 MCP tools (15 deterministic reproducibility tools + Stage 1c opt-in 3-model blinded Adaption triage) for federated OpenAlex/Crossref/SciSpace/Semantic Scholar discovery, SPAR-4-SLR & PRISMA 2020 conservation, blinded human IRR, and 4-way manuscript integrity audits.',
+        id: 'Server Model Context Protocol + bundel Agent Skill open-source berisi 16 tool MCP (15 tool reprodusibilitas deterministik + Stage 1c triase buta 3-model Adaption opsional) untuk pencarian literatur terfederasi, konservasi alur SPAR-4-SLR & PRISMA 2020, reliabilitas antar-penilai manusia tersamar, dan audit integritas 4-arah.',
       },
-      highlights: ['SPAR-4-SLR / PRISMA 2020', 'Cohen’s κ & PABAK', '4-Way Integrity Audit'],
-      stack: ['Python', 'MCP Server', 'ADO-TCM Matrix', 'Reproducible SLR'],
+      highlights: ['16 MCP Tools · SPAR-4-SLR / PRISMA', 'Blinded Multi-Agent & Human IRR', '4-Way Integrity Audit'],
+      stack: ['Python · FastMCP', 'Federated Scholarly Search', 'Multi-Agent Triage', 'Prelint Spec-Verified'],
       ctaLabel: {
         en: 'Inspect Repository',
         id: 'Lihat Repositori',
