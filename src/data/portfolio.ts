@@ -233,17 +233,17 @@ export const portfolio: PortfolioData = {
         },
       },
       {
-        value: '3,300+',
+        value: '3,330+',
         label: {
-          en: 'Audio Vocab & Idioms Live',
-          id: 'Kosakata & Idiom Ber-Audio',
+          en: 'Edge Audio & Studio Dialogs',
+          id: 'Audio Kosakata & Dialog Studio',
         },
       },
       {
-        value: '900+',
+        value: '1,390',
         label: {
-          en: 'Interactive TOEFL Drills',
-          id: 'Latihan TOEFL Interaktif',
+          en: '100% Deep TOEFL Explanations',
+          id: '100% Pembahasan Soal TOEFL',
         },
       },
     ],
@@ -330,19 +330,19 @@ export const portfolio: PortfolioData = {
       displayUrl: 'toefl.malezy.me',
       status: 'live',
       statusLabel: {
-        en: 'Live · Production',
-        id: 'Live · Produksi',
+        en: 'Live · v1.5 Voice Lab',
+        id: 'Live · v1.5 Voice Lab',
       },
       category: {
-        en: 'Applied EdTech Platform',
-        id: 'Platform EdTech Terapan',
+        en: 'Applied EdTech & Voice Lab',
+        id: 'Platform EdTech & Voice Lab',
       },
       summary: {
-        en: 'Interactive TOEFL ITP preparation platform featuring 900+ structured drills, a 3,300+ audio-backed vocabulary and idioms studio, and an adaptive study tracker running on lean edge infrastructure.',
-        id: 'Platform persiapan TOEFL ITP interaktif dengan 900+ latihan terstruktur, studio kosakata & idiom ber-audio 3.300+, serta pelacak belajar adaptif di infrastruktur edge yang ringan.',
+        en: 'Interactive TOEFL ITP and speaking preparation platform featuring 100% coverage of 1,390 deep distractor-trap explanations, a 3,330+ edge-cached audio studio, a 4D Speaking & MNC Interview Voice Lab with permanent C1 studio audio, and 20 multi-speaker dialogues.',
+        id: 'Platform persiapan TOEFL ITP dan speaking interaktif dengan cakupan 100% (1.390 pembahasan jebakan pengecoh), studio audio 3.330+, Speaking & MNC Interview Voice Lab ber-rubrik 4D dengan audio studio C1 permanen, serta 20 dialog multi-pembicara.',
       },
-      highlights: ['900+ Drills', '3,300+ Audio Vocab & Idioms', 'Adaptive Study Tracker'],
-      stack: ['Cloudflare Pages', 'Edge-Cached S3 Audio', 'SQLite Parity', 'Privacy-First'],
+      highlights: ['1,390 Deep Explanations (100%)', '4D Voice Lab + 20 Dialogs', '3,330+ Edge Audio'],
+      stack: ['Cloudflare Pages & D1', 'Gradium Full-Duplex TTS', 'Edge-Cached S3 Audio', 'Privacy-First'],
       ctaLabel: {
         en: 'Launch TOEFL-Mal',
         id: 'Buka TOEFL-Mal',
@@ -355,19 +355,19 @@ export const portfolio: PortfolioData = {
       displayUrl: 'loker.malezy.me',
       status: 'live',
       statusLabel: {
-        en: 'Live · Edge + GIS',
-        id: 'Live · Edge + GIS',
+        en: 'Live · v1.2 Edge + GIS',
+        id: 'Live · v1.2 Edge + GIS',
       },
       category: {
         en: 'Batam Career & Job Intelligence',
         id: 'Intelijen Karier & Loker Batam',
       },
       summary: {
-        en: 'Verified Batam career intelligence platform combining 116 official ATS/portal openings, an interactive Leaflet GIS industrial zone map (Batamindo, Panbil, Nongsa, Nagoya), UMK 2027 comparator (Rp 5.82M), AK-1 wizard, anti-scam defense, and strict 2-Zone ZDR AI CV matching bridged with TOEFL-Mal.',
-        id: 'Platform intelijen karier & loker Batam terverifikasi berisi 116 lowongan ATS/portal resmi, peta GIS interaktif kawasan industri (Batamindo, Panbil, Nongsa, Nagoya), kalkulator UMK 2027 (Rp 5,82 jt), wizard AK-1, anti-scam, dan AI CV matcher ZDR 2-Zona terhubung dengan TOEFL-Mal.',
+        en: 'Verified Batam career intelligence platform combining 116 AI-enriched official ATS/portal openings, an interactive Leaflet GIS industrial zone map (Batamindo, Panbil, Nongsa, Nagoya), an R01–R10 deterministic anti-scam forensic engine, a bilingual UMK 2027 (Rp 5.82M) salary negotiation matrix, and strict 2-Zone ZDR AI CV matching.',
+        id: 'Platform intelijen karier & loker Batam terverifikasi berisi 116 lowongan ATS/portal resmi ter-enrich AI, peta GIS interaktif kawasan industri (Batamindo, Panbil, Nongsa, Nagoya), mesin forensik anti-scam 10 aturan (R01–R10), matriks negosiasi gaji bilingual UMK 2027 (Rp 5,82 jt), dan AI CV matcher ZDR 2-Zona.',
       },
-      highlights: ['116 Verified Jobs', 'Batam Industrial GIS', 'UMK 2027 · 2-Zone ZDR AI'],
-      stack: ['Cloudflare Pages & D1', 'Leaflet GIS', 'Workers AI ZDR', 'PropData Pipeline'],
+      highlights: ['116 AI-Enriched Jobs', 'R01–R10 Anti-Scam Engine', 'UMK 2027 Negotiation Matrix'],
+      stack: ['Cloudflare Pages & D1', 'Leaflet GIS', 'Workers AI ZDR', 'Forensic Rule Engine'],
       ctaLabel: {
         en: 'Open Loker Batam',
         id: 'Buka Loker Batam',
